@@ -1,0 +1,31 @@
+User_ID,Rank,O*NET-SOC Code,Career,Similarity_Score
+Student_01,1,15-2051.00,Data Scientists,0.6339662075042725
+Student_01,2,15-2041.00,Statisticians,0.5541037321090698
+Student_01,3,15-1252.00,Software Developers,0.5538897514343262
+Student_01,4,43-9111.00,Statistical Assistants,0.5399143695831299
+Student_01,5,15-1221.00,Computer and Information Research Scientists,0.5254993438720703
+Student_02,1,19-4021.00,Biological Technicians,0.6607908010482788
+Student_02,2,19-1029.00,"Biological Scientists, All Other",0.6460682153701782
+Student_02,3,29-1222.00,"Physicians, Pathologists",0.6371787786483765
+Student_02,4,15-2041.01,Biostatisticians,0.636398196220398
+Student_02,5,25-1042.00,"Biological Science Teachers, Postsecondary",0.6141430139541626
+Student_03,1,27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",0.7424263954162598
+Student_03,2,27-1024.00,Graphic Designers,0.6615068912506104
+Student_03,3,27-1011.00,Art Directors,0.6246433258056641
+Student_03,4,27-1021.00,Commercial and Industrial Designers,0.6237595081329346
+Student_03,5,27-1014.00,Special Effects Artists and Animators,0.5879424810409546
+Student_04,1,25-1011.00,"Business Teachers, Postsecondary",0.5955445766448975
+Student_04,2,11-3031.00,Financial Managers,0.5731683969497681
+Student_04,3,13-2051.00,Financial and Investment Analysts,0.5727547407150269
+Student_04,4,13-2052.00,Personal Financial Advisors,0.5579912066459656
+Student_04,5,13-2099.00,"Financial Specialists, All Other",0.5506359338760376
+Student_05,1,19-4061.00,Social Science Research Assistants,0.6571866869926453
+Student_05,2,11-9151.00,Social and Community Service Managers,0.6362592577934265
+Student_05,3,21-1099.00,"Community and Social Service Specialists, All Other",0.5638618469238281
+Student_05,4,19-3041.00,Sociologists,0.5574074983596802
+Student_05,5,19-3094.00,Political Scientists,0.5440218448638916
+Student_06,1,19-4061.00,Social Science Research Assistants,0.5578367710113525
+Student_06,2,19-3092.00,Geographers,0.5202857255935669
+Student_06,3,19-3022.00,Survey Researchers,0.500728964805603
+Student_06,4,19-3094.00,Political Scientists,0.4996883273124695
+Student_06,5,19-2041.01,Climate Change Policy Analysts,0.4897884130477905
