@@ -181,6 +181,12 @@ Consult the original source for applicable licensing and attribution requirement
 
 The data has been adapted and processed for educational purposes as part of the DS 4002 CareerMatch case study.
 
+Data source: O*NET® 31.0 Database, U.S. Department of Labor, Employment and Training Administration (USDOL/ETA).
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+O*NET® is a trademark of USDOL/ETA. Mercy Soly adapted the data through filtering, aggregation, and text preprocessing for this educational case study. These modifications have not been endorsed, approved, or tested by USDOL/ETA.
+
 ## Reproducibility
 
 All seven Python scripts were successfully executed in Google Colab using a fresh clone of the GitHub repository.
