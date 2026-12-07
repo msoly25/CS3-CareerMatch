@@ -2,16 +2,24 @@
 
 ## Reading 1: Introductory Reading
 
-**What Is Cosine Similarity? — IBM**
+**Cosine Similarity and Its Applications in the Domains of Artificial Intelligence**
 
-https://www.ibm.com/think/topics/cosine-similarity
+David Oniani (2020)
 
-This reading introduces cosine similarity and how it is used to measure similarity between vectors.
+PDF: https://oniani.org/pdf/cosine_similarity_ai.pdf
+
+This article introduces cosine similarity, its mathematical foundations, and its applications in natural language processing and artificial intelligence. It provides students with foundational knowledge for understanding how CareerMatch compares student profiles with occupational profiles to generate career recommendations.
 
 ## Reading 2: Technical Reading
 
-**Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks — Reimers and Gurevych (2019)**
+**Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks**
 
-https://aclanthology.org/D19-1410/
+Nils Reimers and Iryna Gurevych (2019)
 
-This reading provides a technical understanding of sentence embeddings and how they can be used to compare textual information.
+PDF: https://aclanthology.org/D19-1410.pdf
+
+This article introduces Sentence-BERT and explains how textual information can be transformed into meaningful numerical embeddings. It provides students with the technical foundation for understanding the sentence embedding methodology used in CareerMatch.
+
+## Purpose of Supplemental Readings
+
+Together, these readings introduce the two primary concepts used in the CareerMatch recommendation system: sentence embeddings and cosine similarity. Students should review both readings before beginning the case study.
